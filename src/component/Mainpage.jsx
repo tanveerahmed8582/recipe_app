@@ -27,6 +27,25 @@ const Mainpage = () => {
   return (
     <>
       <h1 className="head">FOOD RECIPE APP</h1>
+      <button
+        onClick={() => {
+          localStorage.removeItem("isLoggedIn");
+          window.location.href = "/login";
+        }}
+        style={{
+          float: "right",
+          margin: "10px",
+          padding: "8px 16px",
+          background: "orangered",
+          color: "white",
+          border: "none",
+          borderRadius: "6px",
+          cursor: "pointer",
+        }}
+      >
+        Logout
+      </button>
+
       <div className="container">
         <div className="searchBar">
           <input type="text" placeholder="Enter Dishe" onChange={handleInput} />
